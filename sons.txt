@@ -1,0 +1,4 @@
+Preciso dos sons de:
+- passos no metal
+- ativar e desativar as caixas
+- som de block para agarrar as caixas
